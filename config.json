@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emaildrocess",
+        "uuid": 11629440,
+        "checksum": "4irlv"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
